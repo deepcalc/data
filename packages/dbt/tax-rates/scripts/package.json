@@ -1,0 +1,13 @@
+{
+  "name": "dbt-tax-rates-scripts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "ts-node generate-seeds.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0"
+  }
+}

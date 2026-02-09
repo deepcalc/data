@@ -1,0 +1,11 @@
+state_code,state_name,last_updated,state_rate,avg_local_rate,avg_combined_rate,max_combined_rate,exempt_groceries,exempt_clothing,exempt_prescription_drugs,exempt_non_prescription_drugs,notes
+CA,California,2026-01-01,7.25,1.74,8.99,10.75,true,false,true,false,State rate is 7.25% (includes mandatory 1.25% local add-on). Some cities/counties add up to 3.5% more.
+FL,Florida,2026-01-01,6,0.98,6.98,7.5,true,false,true,false,Groceries exempt (unprepared food only). Prepared food sold for immediate consumption is taxable. Sales tax holidays throughout the year may exempt clothing temporarily.
+GA,Georgia,2026-01-01,4,3.49,7.49,9,partial,false,true,false,Groceries exempt from state tax but subject to local taxes. Floating Local Option Sales Tax (FLOST) may add up to 1% in some counties for property tax relief.
+IL,Illinois,2026-01-01,6.25,2.71,8.96,11,partial,false,partial,partial,"State eliminated 1% grocery tax Jan 2026, but local jurisdictions may impose their own 1% local grocery tax. Prescription drugs taxed at reduced 1% state rate."
+MI,Michigan,2026-01-01,6,0,6,6,true,false,true,false,No local sales taxes in Michigan - uniform 6% statewide. Groceries exempt. Sales tax on interstate motor carriers eliminated Jan 2026.
+NC,North Carolina,2026-01-01,4.75,2.27,7.02,7.5,partial,false,true,false,Groceries exempt from state sales tax but subject to uniform 2% local tax. Corporate income tax rate reduced in 2026.
+NY,New York,2026-01-01,4,4.54,8.54,8.875,true,partial,true,true,Clothing and footwear under $110 per item exempt from state tax (some localities still tax). Both prescription and non-prescription drugs exempt.
+OH,Ohio,2026-01-01,5.75,1.26,7.01,8,true,false,true,false,"Groceries exempt. Several sales tax exemptions repealed in 2026 (loaner cars, refrigerated vending machine food, advertising materials)."
+PA,Pennsylvania,2026-01-01,6,0.34,6.34,8,true,true,true,true,"Most clothing exempt (except formalwear, sportswear, some accessories). Philadelphia adds 2%, Allegheny County (Pittsburgh) adds 1%."
+TX,Texas,2026-01-01,6.25,2.01,8.26,8.25,true,false,true,true,All medicine (prescription and OTC) exempt. Back-to-school sales tax holiday in August exempts clothing and footwear under $100.

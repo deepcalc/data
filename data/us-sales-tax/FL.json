@@ -1,0 +1,16 @@
+{
+  "state": "Florida",
+  "code": "FL",
+  "last_updated": "2026-01-01",
+  "state_rate": 6.00,
+  "avg_local_rate": 0.98,
+  "avg_combined_rate": 6.98,
+  "max_combined_rate": 7.50,
+  "exemptions": {
+    "groceries": true,
+    "clothing": false,
+    "prescription_drugs": true,
+    "non_prescription_drugs": false
+  },
+  "notes": "Groceries exempt (unprepared food only). Prepared food sold for immediate consumption is taxable. Sales tax holidays throughout the year may exempt clothing temporarily."
+}

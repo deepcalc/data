@@ -1,0 +1,16 @@
+{
+  "state": "North Carolina",
+  "code": "NC",
+  "last_updated": "2026-01-01",
+  "state_rate": 4.75,
+  "avg_local_rate": 2.27,
+  "avg_combined_rate": 7.02,
+  "max_combined_rate": 7.50,
+  "exemptions": {
+    "groceries": "partial",
+    "clothing": false,
+    "prescription_drugs": true,
+    "non_prescription_drugs": false
+  },
+  "notes": "Groceries exempt from state sales tax but subject to uniform 2% local tax. Corporate income tax rate reduced in 2026."
+}

@@ -1,0 +1,16 @@
+{
+  "state": "Ohio",
+  "code": "OH",
+  "last_updated": "2026-01-01",
+  "state_rate": 5.75,
+  "avg_local_rate": 1.26,
+  "avg_combined_rate": 7.01,
+  "max_combined_rate": 8.00,
+  "exemptions": {
+    "groceries": true,
+    "clothing": false,
+    "prescription_drugs": true,
+    "non_prescription_drugs": false
+  },
+  "notes": "Groceries exempt. Several sales tax exemptions repealed in 2026 (loaner cars, refrigerated vending machine food, advertising materials)."
+}

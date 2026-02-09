@@ -1,0 +1,16 @@
+{
+  "state": "New York",
+  "code": "NY",
+  "last_updated": "2026-01-01",
+  "state_rate": 4.00,
+  "avg_local_rate": 4.54,
+  "avg_combined_rate": 8.54,
+  "max_combined_rate": 8.875,
+  "exemptions": {
+    "groceries": true,
+    "clothing": "partial",
+    "prescription_drugs": true,
+    "non_prescription_drugs": true
+  },
+  "notes": "Clothing and footwear under $110 per item exempt from state tax (some localities still tax). Both prescription and non-prescription drugs exempt."
+}

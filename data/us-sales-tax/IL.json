@@ -1,0 +1,16 @@
+{
+  "state": "Illinois",
+  "code": "IL",
+  "last_updated": "2026-01-01",
+  "state_rate": 6.25,
+  "avg_local_rate": 2.71,
+  "avg_combined_rate": 8.96,
+  "max_combined_rate": 11.00,
+  "exemptions": {
+    "groceries": "partial",
+    "clothing": false,
+    "prescription_drugs": "partial",
+    "non_prescription_drugs": "partial"
+  },
+  "notes": "State eliminated 1% grocery tax Jan 2026, but local jurisdictions may impose their own 1% local grocery tax. Prescription drugs taxed at reduced 1% state rate."
+}

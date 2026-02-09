@@ -1,0 +1,16 @@
+{
+  "state": "Georgia",
+  "code": "GA",
+  "last_updated": "2026-01-01",
+  "state_rate": 4.00,
+  "avg_local_rate": 3.49,
+  "avg_combined_rate": 7.49,
+  "max_combined_rate": 9.00,
+  "exemptions": {
+    "groceries": "partial",
+    "clothing": false,
+    "prescription_drugs": true,
+    "non_prescription_drugs": false
+  },
+  "notes": "Groceries exempt from state tax but subject to local taxes. Floating Local Option Sales Tax (FLOST) may add up to 1% in some counties for property tax relief."
+}

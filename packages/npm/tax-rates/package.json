@@ -1,0 +1,35 @@
+{
+  "name": "@deepcalc/tax-rates",
+  "version": "0.1.0",
+  "description": "US federal tax brackets, EU VAT rates, and US state sales tax data",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "generate": "ts-node scripts/generate-data.ts",
+    "build": "tsc",
+    "prepublishOnly": "npm run generate && npm run build"
+  },
+  "keywords": [
+    "tax",
+    "tax-brackets",
+    "vat",
+    "sales-tax",
+    "irs",
+    "deepcalc"
+  ],
+  "author": "deepcalc",
+  "license": "MIT",
+  "homepage": "https://deepcalc.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deepcalc/data"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0"
+  }
+}

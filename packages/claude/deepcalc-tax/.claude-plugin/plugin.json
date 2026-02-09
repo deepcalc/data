@@ -1,0 +1,30 @@
+{
+  "name": "deepcalc-tax",
+  "version": "0.1.0",
+  "description": "Tax rate reference data: US federal brackets, EU VAT rates, US state sales tax",
+  "homepage": "https://deepcalc.com",
+  "skills": [
+    {
+      "name": "us-federal-tax",
+      "description": "US federal income tax brackets, standard deductions, and FICA rates for 2025-2026",
+      "path": "skills/us-federal-tax.md"
+    },
+    {
+      "name": "eu-vat-rates",
+      "description": "EU VAT rates for all 27 member states",
+      "path": "skills/eu-vat-rates.md"
+    },
+    {
+      "name": "us-sales-tax",
+      "description": "US state sales tax rates and exemptions for top 10 states",
+      "path": "skills/us-sales-tax.md"
+    }
+  ],
+  "commands": [
+    {
+      "name": "tax:lookup",
+      "description": "Look up tax rates by country, state, or filing status",
+      "path": "commands/tax-lookup.md"
+    }
+  ]
+}

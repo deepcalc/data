@@ -1,0 +1,16 @@
+{
+  "state": "Pennsylvania",
+  "code": "PA",
+  "last_updated": "2026-01-01",
+  "state_rate": 6.00,
+  "avg_local_rate": 0.34,
+  "avg_combined_rate": 6.34,
+  "max_combined_rate": 8.00,
+  "exemptions": {
+    "groceries": true,
+    "clothing": true,
+    "prescription_drugs": true,
+    "non_prescription_drugs": true
+  },
+  "notes": "Most clothing exempt (except formalwear, sportswear, some accessories). Philadelphia adds 2%, Allegheny County (Pittsburgh) adds 1%."
+}

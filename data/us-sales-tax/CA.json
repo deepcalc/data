@@ -1,0 +1,16 @@
+{
+  "state": "California",
+  "code": "CA",
+  "last_updated": "2026-01-01",
+  "state_rate": 7.25,
+  "avg_local_rate": 1.74,
+  "avg_combined_rate": 8.99,
+  "max_combined_rate": 10.75,
+  "exemptions": {
+    "groceries": true,
+    "clothing": false,
+    "prescription_drugs": true,
+    "non_prescription_drugs": false
+  },
+  "notes": "State rate is 7.25% (includes mandatory 1.25% local add-on). Some cities/counties add up to 3.5% more."
+}

@@ -1,0 +1,53 @@
+name: 'dbt_tax_rates'
+version: '0.1.0'
+config-version: 2
+
+require-dbt-version: [">=1.0.0", "<2.0.0"]
+
+profile: 'default'
+
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+
+seeds:
+  dbt_tax_rates:
+    +schema: tax_data
+    us_federal_brackets_2025:
+      +column_types:
+        rate: float
+        min_income: integer
+        max_income: integer
+    us_federal_brackets_2026:
+      +column_types:
+        rate: float
+        min_income: integer
+        max_income: integer
+    us_sales_tax:
+      +column_types:
+        state_rate: float
+        avg_local_rate: float
+        avg_combined_rate: float
+        max_combined_rate: float
+    eu_vat_rates:
+      +column_types:
+        standard: float
+        super_reduced: float
+        parking: float
+    us_fica:
+      +column_types:
+        ss_employee_rate: float
+        ss_employer_rate: float
+        ss_self_employed_rate: float
+        ss_wage_base: integer
+        medicare_employee_rate: float
+        medicare_employer_rate: float
+        medicare_self_employed_rate: float
+        additional_medicare_rate: float
+    us_standard_deductions:
+      +column_types:
+        single: integer
+        married_filing_jointly: integer
+        married_filing_separately: integer
+        head_of_household: integer
+        additional_65_or_blind_single: integer
+        additional_65_or_blind_married: integer
